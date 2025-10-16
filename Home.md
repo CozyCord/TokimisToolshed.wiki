@@ -38,6 +38,7 @@ Mines a 3x3 area of Shovel Mineable blocks. (Sand, Dirt, Gravel, etc.)
 * The Wooden Tools can be used a Furnace Fuel.
 * The Iron > Diamond Tools can be smelted back for one of the material. (Iron Hammer > Iron Ingot)
 * The Netherite Tools can be smelted back for one Netherite Scrap.
+* The Netherite Tools don't burn just like Vanilla tools!
 
 # ❓FAQ
 Q: What versions does it support?
